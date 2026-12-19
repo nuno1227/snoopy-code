@@ -29,6 +29,14 @@ No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido 
 
 ![Agents Hotel integrado com uma verificação de teclado pendente e o botão Preparar continuação](images/snoopy-code.png)
 
+### O que mudou na 1.8.0
+
+- A sala do Hotel abre com o maior zoom que cabe na tela e usa a fonte do editor, sem vinheta nas bordas.
+- Sofás e piso xadrez seguem a paleta, e o destaque é papel e tinta. O vermelho fica para alertas.
+- Um andar sem tarefas mostra o retrato e o nome de quem trabalha ali.
+
+![Sala do Hotel no tema claro, com o painel do andar mostrando o retrato do personagem](images/snoopy-code-sala-acabamento.png)
+
 ### O que mudou na 1.7.0
 
 - Os controles da sala interativa (Editar sala, Ajustes, zoom e rádio) usam as cores do editor e estão em português.
