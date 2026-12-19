@@ -29,6 +29,13 @@ No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido 
 
 ![Agents Hotel integrado com uma verificação de teclado pendente e o botão Preparar continuação](images/snoopy-code.png)
 
+### O que mudou na 1.9.0
+
+- O painel de cada andar do Hotel lista as últimas tarefas que passaram por ele: resultado, tempo, testes, quando terminou e modelo.
+- Um clique numa tarefa do histórico abre ela na aba Tarefas.
+
+![Sala do andar de Desenvolvimento com o painel lateral mostrando as últimas tarefas do andar](images/snoopy-code-historico-andar.png)
+
 ### O que mudou na 1.8.0
 
 - A sala do Hotel abre com o maior zoom que cabe na tela e usa a fonte do editor, sem vinheta nas bordas.
