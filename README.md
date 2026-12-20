@@ -29,6 +29,13 @@ No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido 
 
 ![Agents Hotel integrado com uma verificação de teclado pendente e o botão Preparar continuação](images/snoopy-code.png)
 
+### O que mudou na 1.10.0
+
+- O prédio do Hotel virou art déco: pilastras de pedra, coroa com antena, neon "HOTEL" na lateral e marquise dourada.
+- O Hotel fica num cais à beira de um canal, com a cidade e uma ponte iluminada refletidas na água. O cenário muda do dia para a noite.
+
+![Hotel art déco à noite, no cais do canal, com a cidade e a ponte refletidas na água](images/snoopy-code-hotel-cais.png)
+
 ### O que mudou na 1.9.0
 
 - O painel de cada andar do Hotel lista as últimas tarefas que passaram por ele: resultado, tempo, testes, quando terminou e modelo.
