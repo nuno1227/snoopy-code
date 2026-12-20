@@ -36,6 +36,8 @@ Para trabalhar com uma equipe de agentes, abra **Agents Hotel**. Cada função o
 
 Clique num andar para entrar na sala e ver quem está trabalhando. As janelas mostram a cidade na hora certa do dia, e o painel lateral lista as últimas tarefas do andar. Em **Tarefas**, confira os arquivos alterados, os testes e o que ficou em aberto. **Preparar continuação** monta o próximo pedido para você revisar antes de enviar.
 
+Os pedidos não enchem sua lista de conversas: cada projeto tem um único chat "Agents Hotel", com cada pedido e seus agentes dentro dele.
+
 ![Sala do Desenvolvimento com janelas para o canal e o painel com as últimas tarefas do andar](images/snoopy-code-sala-janelas.png)
 
 <details>
