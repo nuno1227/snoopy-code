@@ -29,6 +29,14 @@ No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido 
 
 ![Agents Hotel integrado com uma verificação de teclado pendente e o botão Preparar continuação](images/snoopy-code.png)
 
+### O que mudou na 1.11.0
+
+- Dois temas feitos à mão, Escuro (tinta) e Claro (papel), no lugar da galeria de temas.
+- Um botão com sol e lua na barra lateral faz a troca. A cor nova entra num círculo que nasce do próprio botão.
+- As salas do Hotel ganharam janelas art déco que mostram a cidade e o canal na hora certa do dia.
+
+![Snoopy Code trocando do tema Escuro para o Claro, com a cor nova chegando em círculo](images/snoopy-code-tema-claro-escuro.png)
+
 ### O que mudou na 1.10.0
 
 - O prédio do Hotel virou art déco: pilastras de pedra, coroa com antena, neon "HOTEL" na lateral e marquise dourada.
