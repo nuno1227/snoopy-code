@@ -4,6 +4,15 @@ Todas as mudanças relevantes do Snoopy Code ficam registradas aqui. O formato s
 
 Os instaladores e o SHA-256 de cada versão estão em [Releases](https://github.com/nuno1227/snoopy-code/releases). Este histórico foi montado a partir das notas que o README trouxe em cada versão.
 
+## [1.13.0] - 2026-12-21
+
+### Adicionado
+- Gateway local em Configurações → Gateway. Ele libera os modelos conectados no Snoopy Code para outros programas do mesmo computador, nos formatos da OpenAI e da Anthropic, com endereço e chave próprios.
+
+### Limitações
+- Os modelos da OpenCode só aparecem com conta ou chave própria.
+- Os modelos do Claude Agent aceitam só texto pelo gateway.
+
 ## [1.12.0] - 2026-12-20
 
 ### Alterado
@@ -170,6 +179,7 @@ Os instaladores e o SHA-256 de cada versão estão em [Releases](https://github.
 - **2026-12-15:** Agents Hotel 1.7.0 integrado, com Workspace, Estúdio, Maestro e verificações em navegador.
 - **2026-12-14:** primeira distribuição do **NZ Code** para Windows x64, baseado no OpenCode, com Agents Hotel 1.5.0 (Cidade, Diretor, Consumo e Memória) e os temas Maré e Ink.
 
+[1.13.0]: https://github.com/nuno1227/snoopy-code/releases/tag/v1.13.0-build.20261221214956991
 [1.12.0]: https://github.com/nuno1227/snoopy-code/releases/tag/v1.12.0-build.20261220150833889
 [1.11.0]: https://github.com/nuno1227/snoopy-code/releases/tag/v1.11.0-build.20261220141550700
 [1.10.0]: https://github.com/nuno1227/snoopy-code/releases/tag/v1.10.0-build.20261220131944405
