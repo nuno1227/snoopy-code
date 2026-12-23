@@ -4,6 +4,39 @@ Todas as mudanças relevantes do Snoopy Code ficam registradas aqui. O formato s
 
 Os instaladores e o SHA-256 de cada versão estão em [Releases](https://github.com/nuno1227/snoopy-code/releases). Este histórico foi montado a partir das notas que o README trouxe em cada versão.
 
+## [1.14.0] - 2026-12-23
+
+### Alterado
+- O prédio do Agents Hotel agora é em 3D. No tema Escuro é noite, no Claro é dia, e a chuva, a neblina e a neve de dezembro aparecem na cidade inteira.
+- Clicar em um andar leva a câmera para dentro da sala. A sala em pixel continua em **Editar sala**, onde ficam os móveis.
+- **Esc** dentro de um andar volta ao prédio em vez de fechar o Hotel.
+
+### Adicionado
+- A equipe anda pelo prédio: chega de elevador, entra na sala, senta para trabalhar e vai ao café ou ao descanso nas pausas.
+- Barra para pedir algo direto para o andar aberto.
+- Setas e **Enter** escolhem e abrem um andar.
+- A qualidade do 3D se ajusta à placa de vídeo. Sem suporte a 3D, o prédio em pixel aparece no lugar.
+
+## [1.13.4] - 2026-12-22
+
+### Adicionado
+- O gateway local oferece também os modelos de imagem e de decisão, e os provedores configurados dentro dos projetos.
+
+## [1.13.3] - 2026-12-22
+
+### Alterado
+- Revisão de acabamento nos dois temas e cerca de 900 textos traduzidos para o português.
+
+## [1.13.2] - 2026-12-22
+
+### Alterado
+- Quando a cota gratuita acaba, a conversa mostra o aviso com o prazo e mantém o modelo escolhido.
+
+## [1.13.1] - 2026-12-21
+
+### Alterado
+- O gateway acompanha o catálogo de conversa do Snoopy Code, incluindo os modelos gratuitos da OpenCode.
+
 ## [1.13.0] - 2026-12-21
 
 ### Adicionado
