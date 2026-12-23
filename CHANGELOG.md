@@ -4,6 +4,15 @@ Todas as mudanças relevantes do Snoopy Code ficam registradas aqui. O formato s
 
 Os instaladores e o SHA-256 de cada versão estão em [Releases](https://github.com/nuno1227/snoopy-code/releases). Este histórico foi montado a partir das notas que o README trouxe em cada versão.
 
+## [1.14.2] - 2026-12-23
+
+### Alterado
+- O servidor local usa menos memória: a lista de modelos ocupa um décimo do espaço e não é mais relida do zero a cada mudança.
+- Abrir um projeto ficou mais rápido.
+
+### Adicionado
+- Depois de meio minuto sem trabalho, o servidor local devolve ao Windows a memória que sobrou das tarefas.
+
 ## [1.14.1] - 2026-12-23
 
 ### Alterado
