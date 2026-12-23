@@ -4,6 +4,12 @@ Todas as mudanças relevantes do Snoopy Code ficam registradas aqui. O formato s
 
 Os instaladores e o SHA-256 de cada versão estão em [Releases](https://github.com/nuno1227/snoopy-code/releases). Este histórico foi montado a partir das notas que o README trouxe em cada versão.
 
+## [1.14.1] - 2026-12-23
+
+### Alterado
+- Snoopy Code mais leve enquanto a IA pensa ou responde: o ícone de atividade e o brilho do texto têm ritmo próprio e deixam de refazer a janela na taxa do monitor.
+- Agents Hotel mais leve: o prédio só desenha o que mudou, na região em que ele está, e diminui o ritmo quando ninguém está mexendo ou quando o Snoopy Code fica atrás de outra janela. A aparência é a mesma.
+
 ## [1.14.0] - 2026-12-23
 
 ### Alterado
