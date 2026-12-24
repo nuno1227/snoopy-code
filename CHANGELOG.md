@@ -4,6 +4,12 @@ Todas as mudanças relevantes do Snoopy Code ficam registradas aqui. O formato s
 
 Os instaladores e o SHA-256 de cada versão estão em [Releases](https://github.com/nuno1227/snoopy-code/releases). Este histórico foi montado a partir das notas que o README trouxe em cada versão.
 
+## [1.14.3] - 2026-12-23
+
+### Alterado
+- Abrir o app usa bem menos memória para quem tem muitas conversas: só os projetos que você abre são carregados, não mais o de cada conversa recente.
+- A memória usada na abertura volta para o Windows assim que o app termina de abrir.
+
 ## [1.14.2] - 2026-12-23
 
 ### Alterado
