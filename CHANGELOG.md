@@ -4,6 +4,18 @@ Todas as mudanças relevantes do Snoopy Code ficam registradas aqui. O formato s
 
 Os instaladores e o SHA-256 de cada versão estão em [Releases](https://github.com/nuno1227/snoopy-code/releases). Este histórico foi montado a partir das notas que o README trouxe em cada versão.
 
+## [1.14.4] - 2026-12-24
+
+### Alterado
+- O app inteiro usa menos de 400 MB alguns segundos depois de assentar, inclusive com o Agents Hotel aberto. As funções e o visual são os mesmos.
+- O servidor local guarda os dados mais juntos na memória, e o pacote ficou sem bibliotecas que nunca eram usadas.
+
+### Adicionado
+- Quando você para de mexer, o app solta caches e devolve ao Windows a memória que não está em uso.
+
+### Corrigido
+- O prédio do Agents Hotel não guarda mais uma cópia do arquivo inteiro enquanto está aberto.
+
 ## [1.14.3] - 2026-12-23
 
 ### Alterado
