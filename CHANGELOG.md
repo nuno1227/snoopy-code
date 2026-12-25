@@ -4,6 +4,17 @@ Todas as mudanças relevantes do Snoopy Code ficam registradas aqui. O formato s
 
 Os instaladores e o SHA-256 de cada versão estão em [Releases](https://github.com/nuno1227/snoopy-code/releases). Este histórico foi montado a partir das notas que o README trouxe em cada versão.
 
+## [1.14.5] - 2026-12-25
+
+### Corrigido
+
+- Trocar o tema com os efeitos de animação do Windows desligados podia travar a janela por vários segundos quando havia uma conversa grande aberta. Agora a cor muda na hora.
+
+### Alterado
+
+- A troca de tema com o círculo faz menos trabalho e continua com o mesmo visual.
+- A opção "Reduzir movimento" do app agora também vale para a troca de tema.
+
 ## [1.14.4] - 2026-12-24
 
 ### Alterado
