@@ -4,6 +4,27 @@ Todas as mudanças relevantes do Snoopy Code ficam registradas aqui. O formato s
 
 Os instaladores e o SHA-256 de cada versão estão em [Releases](https://github.com/nuno1227/snoopy-code/releases). Este histórico foi montado a partir das notas que o README trouxe em cada versão.
 
+## [1.15.0] - 2026-12-25
+
+### Adicionado
+
+- Maestro no Agents Hotel: lê o pedido, responde sozinho quando é conversa ou dúvida e chama só os especialistas necessários.
+- Memória única por projeto, usada pelo chat e pelo Hotel, com regras, decisões e lições. Uma decisão nova substitui a antiga, e dá para desfazer o que um agente anotou.
+- Agente revisor no chat, para conferir uma mudança sem editar arquivos.
+
+### Alterado
+
+- Correções voltam para a mesma conversa do especialista, em vez de começar outra.
+- O revisor do Hotel roda os testes do projeto no modo Editar original.
+- Cada critério do pedido precisa de evidência. O que falta é cobrado uma vez e depois fica como pendente.
+- A busca nas notas acha pelo assunto, mesmo com outras palavras.
+- As anotações por andar deram lugar ao Cérebro. As antigas continuam guardadas, sem uso, e podem ser apagadas.
+
+### Corrigido
+
+- Salvar uma equipe ou um agente apagava o resto do `opencode.json` do projeto quando o arquivo tinha comentários.
+- Decisões que citavam palavras como "senha" ou "token" não eram guardadas. Credenciais continuam bloqueadas.
+
 ## [1.14.5] - 2026-12-25
 
 ### Corrigido

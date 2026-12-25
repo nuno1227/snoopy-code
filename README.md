@@ -22,17 +22,21 @@ Programe com IA no Windows: editor, terminal e uma equipe de agentes num app só
 
 ## Agents Hotel
 
-Uma equipe de agentes trabalhando para você, num prédio em 3D. Cada andar cuida de uma parte: planejar, programar, revisar, publicar. O andar que está trabalhando acende, e o que precisa de você fica vermelho. Clique nele para entrar na sala.
+Uma equipe de agentes trabalhando para você, num prédio em 3D. O Maestro lê o pedido, responde ou chama só os especialistas necessários: planejar, programar, revisar, publicar. O andar que está trabalhando acende, e o que precisa de você fica vermelho. Clique nele para entrar na sala.
 
 ![Prédio do Agents Hotel à noite, com dois andares acesos](images/snoopy-code-hotel-3d.jpg)
 
 Antes de cada pedido você escolhe: **Só analisar**, que não altera nada, ou **Editar original**, que muda arquivos e roda comandos no seu projeto.
 
+## Memória do projeto
+
+Regras, decisões e lições ficam guardadas por projeto e valem no chat e no Hotel. Diga "guarde esta regra" na conversa, ou abra **Cérebro** no Hotel para ler, editar e desfazer. As notas ficam no seu computador, e trechos delas vão para o modelo que você escolheu.
+
 ## Bom saber
 
 - **Atualizações:** o app avisa quando sai versão nova. Espere as tarefas terminarem antes de atualizar.
 - **Aviso do Windows:** o instalador ainda não tem assinatura digital. Para conferir o arquivo, compare com o SHA-256 da [página da versão](https://github.com/nuno1227/snoopy-code/releases/latest).
-- **Memória:** quando você para de mexer, o app devolve ao Windows o que não está usando.
+- **Uso de RAM:** quando você para de mexer, o app devolve ao Windows o que não está usando.
 - **Código:** este repositório traz o app pronto e a documentação. O [Agents Hotel independente](https://github.com/nuno1227/agents-hotel) tem código aberto e funciona no VS Code e no Antigravity.
 
 As imagens usam projetos de demonstração.
