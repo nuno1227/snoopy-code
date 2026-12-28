@@ -4,6 +4,20 @@ Todas as mudanças relevantes do Snoopy Code ficam registradas aqui. O formato s
 
 Os instaladores e o SHA-256 de cada versão estão em [Releases](https://github.com/nuno1227/snoopy-code/releases). Este histórico foi montado a partir das notas que o README trouxe em cada versão.
 
+## [1.16.0] - 2026-12-28
+
+### Adicionado
+
+- Cérebro na lateral do Snoopy Code e em Ctrl+Shift+M, com as notas de todos os projetos e da biblioteca global.
+- Vista de cérebro 3D, com uma região para cada tipo de nota.
+- Vista em grafo, com as citações entre notas e os assuntos parecidos, inclusive entre projetos.
+- Escolha do projeto ao criar uma nota.
+
+### Alterado
+
+- O Cérebro do Agents Hotel usa a mesma tela e abre no projeto atual.
+- A busca acende as notas encontradas no cérebro e no grafo.
+
 ## [1.15.0] - 2026-12-25
 
 ### Adicionado
@@ -277,6 +291,7 @@ Os instaladores e o SHA-256 de cada versão estão em [Releases](https://github.
 - **2026-12-15:** Agents Hotel 1.7.0 integrado, com Workspace, Estúdio, Maestro e verificações em navegador.
 - **2026-12-14:** primeira distribuição do **NZ Code** para Windows x64, baseado no OpenCode, com Agents Hotel 1.5.0 (Cidade, Diretor, Consumo e Memória) e os temas Maré e Ink.
 
+[1.16.0]: https://github.com/nuno1227/snoopy-code/releases/tag/v1.16.0-build.20261228194658028
 [1.13.0]: https://github.com/nuno1227/snoopy-code/releases/tag/v1.13.0-build.20261221214956991
 [1.12.0]: https://github.com/nuno1227/snoopy-code/releases/tag/v1.12.0-build.20261220150833889
 [1.11.0]: https://github.com/nuno1227/snoopy-code/releases/tag/v1.11.0-build.20261220141550700

@@ -30,7 +30,11 @@ Antes de cada pedido você escolhe: **Só analisar**, que não altera nada, ou *
 
 ## Memória do projeto
 
-Regras, decisões e lições ficam guardadas por projeto e valem no chat e no Hotel. Diga "guarde esta regra" na conversa, ou abra **Cérebro** no Hotel para ler, editar e desfazer. As notas ficam no seu computador, e trechos delas vão para o modelo que você escolheu.
+Regras, decisões e lições ficam guardadas por projeto e valem no chat e no Hotel. Diga "guarde esta regra" na conversa, ou abra o **Cérebro** na lateral para ler, editar e desfazer. As notas ficam no seu computador, e trechos delas vão para o modelo que você escolheu.
+
+![Cérebro em 3D, com as notas de todos os projetos separadas em regras, decisões, lições, relatos e notas](images/snoopy-code-cerebro.png)
+
+O Cérebro junta as notas de todos os seus projetos. Gire para explorar, ou troque para o grafo e veja como uma nota se liga à outra.
 
 ## Bom saber
 
