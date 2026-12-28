@@ -1,18 +1,16 @@
 # Novidades
 
-## [1.17.0] - 2026-12-28
+## [1.18.0] - 2026-12-28
 
 ### Adicionado
 
-- Galáxia no Cérebro: uma órbita por projeto, com as notas circulando em volta de um planeta.
-- Testar a memória: mostra quais notas chegariam aos agentes em um pedido, sem enviar nada a um modelo.
-- Faxina de notas repetidas ou em contradição.
-- Backup de todas as notas, com importação do arquivo ou de uma pasta do Obsidian.
-- Tornar global, para levar uma nota de um projeto para a biblioteca global.
-- Guardar no Cérebro, ao selecionar um trecho do chat.
+- O Cérebro aprende sozinho no fim das conversas, sem pedir aprovação. Dá para desligar em Ferramentas.
+- Notas usadas e aprendidas aparecem embaixo de cada resposta, com abrir e desligar.
+- Turno da noite no Agents Hotel, com resumo de manhã.
+- Modo leve, que corta as animações quando o PC não acompanha.
 
 ### Alterado
 
-- O Cérebro tem um visual novo, feito de grãos de luz, no escuro e no claro.
+- Na galáxia e no cérebro, a nota acende no momento em que um agente a usa.
 
-[1.17.0]: https://github.com/nuno1227/snoopy-code/releases/latest
+[1.18.0]: https://github.com/nuno1227/snoopy-code/releases/latest
