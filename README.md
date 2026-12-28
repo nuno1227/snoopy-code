@@ -24,11 +24,17 @@ Uma equipe de agentes trabalhando num prédio em 3D. Você faz o pedido, o Maest
 
 ![Prédio do Agents Hotel à noite, com dois andares acesos](images/snoopy-code-hotel-3d.jpg)
 
+Precisa de algo pronto de manhã? Clique em **À noite** e o pedido começa sozinho às 23:00. No dia seguinte, um resumo mostra o que ficou pronto, o que falhou e o que precisa de você. O PC precisa ficar ligado, com o app aberto.
+
+![Três pedidos esperando o turno da noite](images/snoopy-code-noite.jpg)
+
 ## Cérebro
 
-As regras, decisões e lições dos seus projetos ficam guardadas aqui, e os agentes consultam antes de trabalhar.
+O app aprende sozinho com as suas conversas. As regras, decisões e lições de cada projeto ficam guardadas aqui, e os agentes consultam antes de trabalhar. Embaixo de cada resposta aparecem as notas que ela usou.
 
-![Galáxia do Cérebro: um planeta no centro e uma órbita para cada projeto, com as notas circulando](images/snoopy-code-galaxia.jpg)
+![Resposta no chat com a lista de notas usadas e uma nota recém-aprendida](images/snoopy-code-memoria.jpg)
+
+![Galáxia do Cérebro: um planeta no centro e uma órbita para cada projeto, com as notas em uso acesas](images/snoopy-code-galaxia.jpg)
 
 ![Cérebro feito de grãos de luz, com as notas separadas por tipo](images/snoopy-code-cerebro.jpg)
 
@@ -37,5 +43,6 @@ As regras, decisões e lições dos seus projetos ficam guardadas aqui, e os age
 - O app avisa quando sai versão nova. Espere as tarefas terminarem antes de atualizar.
 - O instalador ainda não tem assinatura digital, então o Windows pode mostrar um aviso. Dá para conferir o arquivo pelo SHA-256 da [página da versão](https://github.com/nuno1227/snoopy-code/releases/latest).
 - As notas ficam no seu computador. Trechos delas vão para o modelo que você escolheu.
+- Para aprender, o app faz uma chamada curta ao modelo depois de conversas com conteúdo. Para desligar: **Cérebro → Ferramentas → Aprender sozinho**.
 
 As imagens usam projetos de demonstração.
